@@ -2,6 +2,10 @@
 https://git-scm.com/downloads  
 에서 설치. OS가 Windows라면 downloads for windows 버튼을 받아 설치한다.
 설치 중 모든 옵션은 기본 옵션으로 한다.
+
++추가로 설치하면 좋은 것
+https://tortoisegit.org/  
+
 ## 2. SSH 설정
 [4.3 Git 서버 - SSH 공개키 만들기](https://git-scm.com/book/ko/v2/Git-%EC%84%9C%EB%B2%84-SSH-%EA%B3%B5%EA%B0%9C%ED%82%A4-%EB%A7%8C%EB%93%A4%EA%B8%B0) 를 참고
 1. Windows 에서 `git bash` 를 검색해 실행한다.
