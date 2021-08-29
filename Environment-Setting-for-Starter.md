@@ -11,7 +11,7 @@ https://tortoisegit.org/
 1. Windows 에서 `git bash` 를 검색해 실행한다.
 2. `ssh-keygen` 를 입력, Enter 키를 눌러 실행하고, passward 를 물어보더라도 Enter 만 눌러 넘어간다.
 3. `cat ~/.ssh/id_rsa.pub`를 입력, 실행하여 나온 텍스트를 드래그 하여 우클릭 > `Copy` 한다.
-4. gitlab 웹페이지로 돌아온다. 로그인이 되어 있어야 한다.
+4. github 웹페이지로 돌아온다. 로그인이 되어 있어야 한다.
 5. 오른쪽 상단에 있는 자신의 프로필 > Setting > SSH and GPG keys 순으로 찾아간다.
 6. 'New SSH key' 를 눌러, 3번 과정에서 복사했던 텍스트를 'Key' 란에 붙여넣기한다. 'Title' 란 은 채워넣지 않아도 좋다.
 ## 3. 프로젝트 받기
